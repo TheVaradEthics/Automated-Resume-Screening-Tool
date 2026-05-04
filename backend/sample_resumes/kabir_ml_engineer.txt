@@ -1,0 +1,6 @@
+Kabir Khan
+Email: kabir@example.com
+Experience: 4 years
+Skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, NumPy, Pandas, SQL, FastAPI, Docker
+Projects: Created ML classification pipelines and deployed prediction APIs using FastAPI.
+Education: M.Tech Artificial Intelligence

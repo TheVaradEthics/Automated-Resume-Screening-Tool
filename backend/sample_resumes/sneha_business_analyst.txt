@@ -1,0 +1,6 @@
+Sneha Deshmukh
+Email: sneha@example.com
+Experience: 2.5 years
+Skills: Excel, SQL, Power BI, Tableau, Data Analysis, Communication, Requirement Gathering, Dashboarding
+Projects: Created KPI reports and business dashboards for monthly performance analysis.
+Education: MBA Business Analytics

@@ -1,0 +1,6 @@
+Riya Patil
+Email: riya@example.com
+Experience: 2 years
+Skills: HTML, CSS, JavaScript, React, Git, UI Design, API Integration
+Projects: Developed responsive web applications and dashboards using React and REST APIs.
+Education: B.Tech Information Technology

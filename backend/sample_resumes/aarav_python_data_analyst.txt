@@ -1,0 +1,7 @@
+Aarav Sharma
+Email: aarav@example.com
+Phone: 9876543210
+Experience: 3 years
+Skills: Python, SQL, Pandas, NumPy, Excel, Power BI, Machine Learning, Data Analysis, Statistics, Communication
+Projects: Built sales dashboard using Power BI and automated data cleaning scripts using Python and Pandas.
+Education: B.Tech Computer Science
